@@ -29,12 +29,9 @@ a{color:var(--link)}
 .hero{position:relative;height:640px;overflow:hidden}
 canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated}
 .hero .wrap{position:relative;color:#fff;text-shadow:3px 3px 0 #232042}
-nav{display:flex;flex-wrap:wrap;align-items:center;gap:20px;padding:18px 0}
+nav{display:flex;flex-wrap:wrap;gap:20px;padding:18px 0}
 nav a{color:#fff;text-decoration:none}
 nav a:first-child{margin-right:auto}
-.brand{display:inline-flex;align-items:center;gap:8px}
-.brand-mark{display:block;height:36px;width:auto;filter:drop-shadow(0 1px 1px rgba(20,16,40,.5))}
-@media (max-width:420px){nav{gap:8px}}
 h1{margin-top:36px}
 h1 span{display:block;animation:rise .7s steps(7) .9s both}
 h1 span+span{animation-delay:1.3s}
@@ -66,7 +63,7 @@ footer a{display:inline-block;margin:0 22px 10px 0}
 </style></head>
 <body><div id="load">loading Cairo...</div>
 <header class="hero" id="top"><canvas id="c" aria-hidden="true"></canvas><div class="wrap">
-<nav><a href="#top" class="brand"><img src="logo.png" alt="MH" width="115" height="80" class="brand-mark">MH</a><a href="#projects">projects</a><a href="#about">about</a><a href="#contact">contact</a></nav>
+<nav><a href="#top">MH</a><a href="#projects">projects</a><a href="#about">about</a><a href="#contact">contact</a></nav>
 <h1><span>Muhammad</span><span>Hamdi</span></h1>
 <p>Frontend developer from Cairo. I build responsive, API-driven web apps with React and Next.js.</p>
 <p class="roles">Open to junior frontend roles, Cairo or remote.</p>
