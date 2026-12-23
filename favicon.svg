@@ -1,4 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Muhammad Hamdi Bakr">
-  <rect width="64" height="64" rx="14" fill="#15171B"/>
-  <text x="32" y="41" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="21" font-weight="600" letter-spacing="0.5" fill="#FBFAF7" text-anchor="middle">MH</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges" role="img" aria-label="Pixel-art sun over a pyramid and Nile">
+  <rect width="16" height="16" fill="#6fd3d8"/>
+  <g fill="#ffd34d">
+    <rect x="11" y="1" width="2" height="1"/>
+    <rect x="10" y="2" width="1" height="2"/>
+    <rect x="11" y="2" width="2" height="2"/>
+    <rect x="13" y="2" width="1" height="2"/>
+    <rect x="11" y="4" width="2" height="1"/>
+  </g>
+  <g fill="#232042">
+    <rect x="8" y="6" width="1" height="1"/>
+    <rect x="7" y="7" width="3" height="1"/>
+    <rect x="6" y="8" width="5" height="1"/>
+    <rect x="5" y="9" width="7" height="1"/>
+    <rect x="4" y="10" width="9" height="1"/>
+    <rect x="3" y="11" width="11" height="1"/>
+    <rect x="2" y="12" width="13" height="1"/>
+    <rect x="1" y="13" width="15" height="1"/>
+  </g>
+  <g fill="#fbf1da">
+    <rect x="8" y="7" width="1" height="1"/>
+    <rect x="7" y="8" width="3" height="1"/>
+    <rect x="6" y="9" width="5" height="1"/>
+    <rect x="5" y="10" width="7" height="1"/>
+    <rect x="4" y="11" width="9" height="1"/>
+    <rect x="3" y="12" width="11" height="1"/>
+    <rect x="2" y="13" width="13" height="1"/>
+  </g>
+  <g fill="#f4a62a">
+    <rect x="9" y="8" width="1" height="1"/>
+    <rect x="9" y="9" width="2" height="1"/>
+    <rect x="9" y="10" width="3" height="1"/>
+    <rect x="8" y="11" width="5" height="1"/>
+    <rect x="8" y="12" width="6" height="1"/>
+    <rect x="8" y="13" width="7" height="1"/>
+  </g>
+  <rect x="0" y="14" width="16" height="2" fill="#0b6e78"/>
+  <path d="M2 14h4v1H2zm8 1h3v1h-3z" fill="#6fd3d8"/>
 </svg>
